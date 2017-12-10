@@ -38,13 +38,14 @@ bot.on("no_match", (obj) => {
 
 ###### Syntax
 ```js
-bot.cmd(command_name, handler);
+bot.cmd(command_name, description, handler);
 ```
 
 ###### Parameters
 Name | Type | Required | Description
 ---|---|---|---
 `command_name` | String | **Yes** | The command you want to handle
+`description` | String | No | Command description. You can get the complete help message with all commands using the `bot.help()` method
 `handler` | Function | **Yes** | The handler that will handle messages with the specified command
 
 ###### Values passed to handler
@@ -58,8 +59,12 @@ Sent to the user
 
 ###### Example
 ```js
-bot.cmd("test", (msg, obj) => {
-  return "Test success! Your message content was: '" + msg + "'.";
+bot.cmd("test", "sure thing tests something", (msg, obj) => {
+  return "Test success! Your message content (excluding command) was: '" + msg + "'.";
+});
+
+bot.cmd("help", "shows the help message", (msg, obj) => {
+  return "Test Bot" + bot.help();
 });
 ```
 
