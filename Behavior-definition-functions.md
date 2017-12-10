@@ -1,5 +1,5 @@
 > Only one handler will be called for a message.    
-> Handlers will be searched in this order: `on()`, `cmd()`, `regex()`.
+> Handlers will be searched in this order: [`on()`](#on), [`cmd()`](#cmd), [`regex()`](#regex).
 
 > Examples assume you did:
 > ```js
