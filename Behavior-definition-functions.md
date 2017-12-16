@@ -3,7 +3,9 @@
 
 > Examples assume you did:
 > ```js
-> var bot = require('vk-chat-bot');
+> const ChatBot = require("vk-chat-bot");
+> var params = {/* ... */}
+> bot = new ChatBot(params);
 > ```
 
 ### `on()`
