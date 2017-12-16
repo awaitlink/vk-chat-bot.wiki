@@ -4,7 +4,7 @@
 > Examples assume you did:
 > ```js
 > const ChatBot = require("vk-chat-bot");
-> var params = {/* ... */}
+> var params = {/* ... */};
 > bot = new ChatBot(params);
 > ```
 
