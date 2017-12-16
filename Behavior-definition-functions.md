@@ -22,16 +22,13 @@ Name | Type | Required | Description
 `event_name` | String | **Yes** | Name of the event you want to handle
 `handler` | Function | **Yes** | The handler that will handle the event
 
-###### Values passed to handler
-Depends on the event type
-
-###### How the returned value is handled
-Depends on the event type
+###### Value passed to handler
+An `APIBuffer` object is passed. See [API Buffer](https://github.com/sudoio/vk-chat-bot/wiki/API-Buffer) wiki for information about using it.
 
 ###### Example
 ```js
-bot.on("no_match", (obj) => {
-  return "I don't know how to respond to your message.";
+bot.on("no_match", ($) => {
+  $.text("I don't know how to respond to your message.");
 });
 ```
 
@@ -50,23 +47,18 @@ Name | Type | Required | Description
 `description` | String | No | Command description. You can get the complete help message with all commands using the `bot.help()` method
 `handler` | Function | **Yes** | The handler that will handle messages with the specified command
 
-###### Values passed to handler
-Parameter # | Type | Description
----|---|---
-**1** | String | The user message, **without the command and prefix**
-**2** | [Private message object](https://vk.com/dev/objects/message) | Complete private message object passed by Callback API
-
-###### How the returned value is handled
-Sent to the user
+###### Value passed to handler
+An `APIBuffer` object is passed. See [API Buffer](https://github.com/sudoio/vk-chat-bot/wiki/API-Buffer) wiki for information about using it.
 
 ###### Example
 ```js
-bot.cmd("test", "sure thing tests something", (msg, obj) => {
-  return "Test success! Your message content (excluding command) was: '" + msg + "'.";
+bot.cmd("test", "sure thing tests something", ($) => {
+  $.text("Test success! Your message content was: '" + $.msg + "'.");
 });
 
-bot.cmd("help", "shows the help message", (msg, obj) => {
-  return "Test Bot" + bot.help();
+bot.cmd("help", "shows the help message", ($) => {
+  // bot.help() returns the help message
+  $.text("Test Bot" + bot.help());
 });
 ```
 
@@ -84,18 +76,12 @@ Name | Type | Required | Description
 `regex` | String | **Yes** | The regex
 `handler` | Function | **Yes** | The handler that will handle messages when the message matches the regex
 
-###### Values passed to handler
-Parameter # | Type | Description
----|---|---
-**1** | String | The user message
-**2** | [Private message object](https://vk.com/dev/objects/message) | Complete private message object passed by Callback API
-
-###### How the returned value is handled
-Sent to the user
+###### Value passed to handler
+An `APIBuffer` object is passed. See [API Buffer](https://github.com/sudoio/vk-chat-bot/wiki/API-Buffer) wiki for information about using it.
 
 ###### Example
 ```js
-bot.regex("(hi|hello|hey)", (msg, obj) => {
-  return "Hello, I am a test bot. You said: " + msg;
+bot.regex(/(hi|hello|hey)/gi, ($) => {
+  $.text("Hello, I am a test bot. You said: " + $.msg);
 });
 ```
