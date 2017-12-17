@@ -81,7 +81,7 @@ An `APIBuffer` object is passed. See [API Buffer](https://github.com/sudoio/vk-c
 
 ###### Example
 ```js
-bot.regex(/(hi|hello|hey)/gi, ($) => {
+bot.regex(/h(i|ello|ey)/i, ($) => {
   $.text("Hello, I am a test bot. You said: " + $.msg);
 });
 ```
