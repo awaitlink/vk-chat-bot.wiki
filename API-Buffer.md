@@ -6,8 +6,62 @@ Name | Description | Notes
 `eventType` | Name of the event |
 
 ### Methods
-Name | Description | Parameters | Notes
----|---|---|---
-`text(txt)` | Sets the reply message text | `txt` - the text to set | 
-`send()` | Sends the composed message to user and `clear`s the buffer | | After the handler finishes its work, this method is called automatically.
-`clear()` | clears the buffer (so you can compose another message) | | 
+> Assuming your `API Buffer` object is `$`
+##### Contents
+- [`text()`](#text)
+
+
+#### `text()`
+> Sets the reply message text
+###### Syntax
+```js
+$.text(txt)
+```
+###### Parameters
+Name | Description
+---|---
+`txt` | the text to set
+
+#### `attach()`
+> Adds an attachment to the message
+###### Syntax
+```js
+$.attach(type, ownerId, resId)
+```
+###### Parameters
+Name | Description
+---|---
+`type` | the type of attachment
+`ownerId` | resource owner ID
+`resId` | resource ID
+> More information on these parameters can be found in [API Docs](https://vk.com/dev/messages.send)
+
+#### `setUid()`
+> Sets a new User ID
+###### Syntax
+```js
+$.setUid(uid)
+```
+###### Parameters
+Name | Description
+---|---
+`uid` | new User ID
+
+#### `send()`
+> Sends the composed message to user
+
+> After the handler finishes its work, this method is called automatically
+###### Syntax
+```js
+$.send()
+```
+
+#### `clear()`
+> Clears the buffer and resets the User ID back to original
+
+> After calling this you can compose another message to the same user
+###### Syntax
+```js
+$.clear()
+```
+
