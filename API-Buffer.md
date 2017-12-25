@@ -10,7 +10,7 @@ Name | Description | Notes
 ##### Contents
 - [`text()`](#text)
 - [`attach()`](#attach)
-- [`setUid()`](#setUid)
+- [`setUid()`](#setuid)
 - [`send()`](#send)
 - [`clear()`](#clear)
 
