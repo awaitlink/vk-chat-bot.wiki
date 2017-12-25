@@ -6,6 +6,8 @@ Name | Description | Notes
 `eventType` | Name of the event |
 
 ### Methods
-Name | Description | Parameters
----|---|---
-`text(txt)` | Sets the reply message text | `txt` - the text to set
+Name | Description | Parameters | Notes
+---|---|---|---
+`text(txt)` | Sets the reply message text | `txt` - the text to set | 
+`send()` | Sends the composed message to user and `clear`s the buffer | | After the handler finishes its work, this method is called automatically.
+`clear()` | clears the buffer (so you can compose another message) | | 
