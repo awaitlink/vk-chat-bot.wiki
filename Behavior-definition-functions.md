@@ -3,9 +3,9 @@
 
 > Examples assume you did:
 > ```js
-> const ChatBot = require("vk-chat-bot");
-> var params = {/* ... */};
-> bot = new ChatBot(params);
+> const ChatBot = require('vk-chat-bot')
+> var params = {/* ... */}
+> var bot = new ChatBot(params)
 > ```
 
 ### `on()`
@@ -13,7 +13,7 @@
 
 ###### Syntax
 ```js
-bot.on(event_name, handler);
+bot.on(event_name, handler)
 ```
 
 ###### Parameters
@@ -27,9 +27,9 @@ An `APIBuffer` object is passed. See [API Buffer](https://github.com/sudoio/vk-c
 
 ###### Example
 ```js
-bot.on("no_match", ($) => {
-  $.text("I don't know how to respond to your message.");
-});
+bot.on('no_match', ($) => {
+  $.text('I don\'t know how to respond to your message.')
+})
 ```
 
 ### `cmd()`
@@ -37,7 +37,7 @@ bot.on("no_match", ($) => {
 
 ###### Syntax
 ```js
-bot.cmd(command_name, description, handler);
+bot.cmd(command_name, description, handler)
 ```
 
 ###### Parameters
@@ -52,14 +52,14 @@ An `APIBuffer` object is passed. See [API Buffer](https://github.com/sudoio/vk-c
 
 ###### Example
 ```js
-bot.cmd("test", "sure thing tests something", ($) => {
-  $.text("Test success! Your message content was: '" + $.msg + "'.");
-});
+bot.cmd('test', 'sure thing tests something', ($) => {
+  $.text(`Test success! Your message content was: ${$.msg}.`)
+})
 
-bot.cmd("help", "shows the help message", ($) => {
+bot.cmd('help', 'shows the help message', ($) => {
   // bot.help() returns the help message
-  $.text("Test Bot" + bot.help());
-});
+  $.text('Test Bot' + bot.help())
+})
 ```
 
 ### `regex()`
@@ -67,7 +67,7 @@ bot.cmd("help", "shows the help message", ($) => {
 
 ###### Syntax
 ```js
-bot.regex(regex, handler);
+bot.regex(regex, handler)
 ```
 
 ###### Parameters
@@ -82,6 +82,6 @@ An `APIBuffer` object is passed. See [API Buffer](https://github.com/sudoio/vk-c
 ###### Example
 ```js
 bot.regex(/h(i|ello|ey)/i, ($) => {
-  $.text("Hello, I am a test bot. You said: " + $.msg);
-});
+  $.text('Hello, I am a test bot. You said: ' + $.msg)
+})
 ```
