@@ -9,6 +9,10 @@ Name | Description | Notes
 > Assuming your `API Buffer` object is `$`
 ##### Contents
 - [`text()`](#text)
+- [`attach()`](#attach)
+- [`setUid()`](#setUid)
+- [`send()`](#send)
+- [`clear()`](#clear)
 
 
 #### `text()`
