@@ -76,6 +76,9 @@ If something is not working, feel free to [open an issue](https://github.com/sud
 ![Event types](https://github.com/sudoio/vk-chat-bot/raw/master/heroku_guide/img/event-types.png)
 
 ## 6. Ready!
-- Now you can have a conversation with your bot.
+- Congratulations, you have just made your own VK chat bot!
 
-![Conversation demo](https://github.com/sudoio/vk-chat-bot/raw/master/heroku_guide/img/conversation-demo.png)
+## 7. What's next?
+- Take a look at other pages of the [wiki](https://github.com/sudoio/vk-chat-bot/wiki) - to understand how the bot works
+- Change or implement new behavior in your bot - it's very simple with `vk-chat-bot`
+- If you have any questions, feature requests or bugs - post an [issue](https://github.com/sudoio/vk-chat-bot/issues)
