@@ -10,14 +10,14 @@
 
 # Methods
 - [Initialization](#initialization)
- - [`constructor()`](#constructor) (`new ChatBot()`)
- - [`start()`](#start)
+  - [`constructor()`](#constructor) (`new ChatBot()`)
+  - [`start()`](#start)
 - [Setting behavior](#setting-behavior)
- - [`on()`](#on)
- - [`cmd()`](#cmd)
- - [`regex()`](#regex)
+  - [`on()`](#on)
+  - [`cmd()`](#cmd)
+  - [`regex()`](#regex)
 - [Other](#other)
- - [`help()`](#help)
+  - [`help()`](#help)
 
 ## Initialization
 #### `constructor()`
