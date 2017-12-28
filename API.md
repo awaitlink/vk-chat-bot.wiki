@@ -7,18 +7,21 @@
 ### Methods
 #### Contents
 - [`call()`](#call)
+- [`scheduleCall()`](#schedulecall)
 - [`send()`](#send)
 
 #### `call()`
-> Call a VK API Method
+> Call a VK API Method    
+> It is recommended to use [`scheduleCall()`](#schedulecall) instead to not exceed the API quota
+
 ###### Syntax
 ```js
-api.call(methodName, params)
+api.call(method, params)
 ```
 ###### Parameters
 Name | Description
 ---|---
-`methodName` | Name of the method
+`method` | Name of the method
 `params` | Object with required parameters, `access_token` will be added automatically
 
 ###### Returns
@@ -37,8 +40,35 @@ api.call('users.get', { user_ids: 1 })
     })
 ```
 
+#### `scheduleCall()`
+> Schedules a call to a VK API Method
+
+###### Syntax
+```js
+api.scheduleCall(method, params, callback)
+```
+###### Parameters
+Name | Description
+---|---
+`method` | Name of the method
+`params` | Object with required parameters, `access_token` will be added automatically
+`callback` | Will be called when the API request succeeds
+
+###### Example
+```js
+api.scheduleCall('users.get', { user_ids: 1 }, (json) => {
+  var userInfo = json.response[0]
+
+  var name = userInfo.first_name
+  var surname = userInfo.last_name
+
+  // ...
+})
+```
+
 #### `send()`
 > Sends a message to a user via User ID
+
 ###### Syntax
 ```js
 api.send(uid, msg, attachment)
