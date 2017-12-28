@@ -30,8 +30,8 @@ A Promise returned by [`request-promise`](https://www.npmjs.com/package/request-
 ###### Example
 ```js
 api.call('users.get', { user_ids: 1 })
-    .then(body => {
-      var userInfo = body.response[0]
+    .then((json) => {
+      var userInfo = json.response[0]
 
       var name = userInfo.first_name
       var surname = userInfo.last_name
