@@ -1,14 +1,71 @@
-> Only one handler will be called for a message.    
-> Handlers will be searched in this order: [`on()`](#on), [`cmd()`](#cmd), [`regex()`](#regex).
-
 > Examples assume you did:
 > ```js
 > const ChatBot = require('vk-chat-bot')
 > var params = {/* ... */}
+> ```
+> See [Params object](#params-object) for more information about `params`.
+> ```js
 > var bot = new ChatBot(params)
 > ```
 
-### `on()`
+# Methods
+- [Initialization](#initialization)
+ - [`constructor()`](#constructor) (`new ChatBot()`)
+ - [`start()`](#start)
+- [Setting behavior](#setting-behavior)
+ - [`on()`](#on)
+ - [`cmd()`](#cmd)
+ - [`regex()`](#regex)
+- [Other](#other)
+ - [`help()`](#help)
+
+## Initialization
+#### `constructor()`
+> Creates a new Chat Bot
+
+###### Syntax
+```js
+var params = {/* ... */}
+var bot = new ChatBot(params)
+```
+> See [Params object](#params-object) for more information about `params`.
+
+###### Parameters
+Name | Type | Required | Description
+---|---|---|---
+`params` | Parameters object | **Yes** | Object containing the required parameters
+
+###### Params object
+Property name | Type | Required | Description
+---|---|---|---
+`vk_api_key` | String | **Yes** | A VK community API key
+`confirmation_token` | String | **Yes** | Confirmation token from Callback API settings
+`group_id` | String or Number | **Yes** | Group ID from Callback API settings
+`secret` | String | **Yes** | Secret key can be set in Callback API settings
+`cmd_prefix` | String | **No** | Each command (for [`cmd()`](#cmd) handlers) should start with this prefix
+
+#### `start()`
+> Starts a Chat Bot
+
+###### Syntax
+```js
+bot.start(port)
+```
+
+###### Parameters
+Name | Type | Required | Description
+---|---|---|---
+`port` | Number | **Yes** | The port bot will run at
+
+## Setting behavior
+
+> Only one handler will be called for a message.    
+> Handlers will be searched in this order:
+> 1. [`on()`](#on)
+> 1. [`cmd()`](#cmd)
+> 1. [`regex()`](#regex)
+
+#### `on()`
 > Handles various special events (see [Special events](https://github.com/sudoio/vk-chat-bot/wiki/Special-events) for more information)
 
 ###### Syntax
@@ -32,7 +89,7 @@ bot.on('no_match', ($) => {
 })
 ```
 
-### `cmd()`
+#### `cmd()`
 > Handler is called if the first word in the message is `cmd_prefix` (defined in the parameters) **+** `command`
 
 ###### Syntax
@@ -44,7 +101,7 @@ bot.cmd(command_name, description, handler)
 Name | Type | Required | Description
 ---|---|---|---
 `command_name` | String | **Yes** | The command you want to handle
-`description` | String | No | Command description. You can get the complete help message with all commands using the `bot.help()` method
+`description` | String | No | Command description. You can get the complete help message with all commands using the [`help()`](#help) method
 `handler` | Function | **Yes** | The handler that will handle messages with the specified command
 
 ###### Value passed to handler
@@ -62,7 +119,7 @@ bot.cmd('help', 'shows the help message', ($) => {
 })
 ```
 
-### `regex()`
+#### `regex()`
 > Handler is called if the message matches the `regex`
 
 ###### Syntax
@@ -84,4 +141,13 @@ An `APIBuffer` object is passed. See [API Buffer](https://github.com/sudoio/vk-c
 bot.regex(/h(i|ello|ey)/i, ($) => {
   $.text('Hello, I am a test bot. You said: ' + $.msg)
 })
+```
+
+## Other
+#### `help()`
+> Returns a help message containing all commands' descriptions (defined with [`cmd()`](#cmd))
+
+###### Syntax
+```js
+bot.help()
 ```
