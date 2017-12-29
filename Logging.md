@@ -1,6 +1,6 @@
-Log message icon | Meaning | Description
+Icon | Meaning | Description
 --- | --- | ---
-`[i]` | Information | Just some information for you
+`[i]` | Information | Just information
 `[>]` | Request | A request to the bot was made
 `[<]` | Response | The bot sent a response to the user
-`[!]` | Error | An error happened. If it happened during initialization or starting, the bot will exit with status code **1**
+`[!]` | Error | An error happened

@@ -94,7 +94,7 @@ bot.on('no_match', ($) => {
 
 ###### Syntax
 ```js
-bot.cmd(command_name, description, handler)
+bot.cmd(command_name[, description], handler)
 ```
 
 ###### Parameters

@@ -19,10 +19,10 @@
 api.call(method, params)
 ```
 ###### Parameters
-Name | Description
----|---
-`method` | Name of the method
-`params` | Object with required parameters, `access_token` will be added automatically
+Name | Required | Description
+---|---|---
+`method` | **Yes** | Name of the method
+`params` | **Yes** | Object with required parameters, `access_token` will be added automatically
 
 ###### Returns
 A Promise returned by [`request-promise`](https://www.npmjs.com/package/request-promise)
@@ -48,11 +48,11 @@ api.call('users.get', { user_ids: 1 })
 api.scheduleCall(method, params, callback)
 ```
 ###### Parameters
-Name | Description
----|---
-`method` | Name of the method
-`params` | Object with required parameters, `access_token` will be added automatically
-`callback` | Will be called when the API request succeeds
+Name | Required | Description
+---|---|---
+`method` | **Yes** | Name of the method
+`params` | **Yes** | Object with required parameters, `access_token` will be added automatically
+`callback` | **Yes** | Will be called when the API request succeeds
 
 ###### Example
 ```js
@@ -74,11 +74,11 @@ api.scheduleCall('users.get', { user_ids: 1 }, (json) => {
 api.send(uid, msg, attachment)
 ```
 ###### Parameters
-Name | Description
+Name | Required | Description
 ---|---
-`uid` | User ID
-`msg` | Message text
-`attachment` | List of attachments, comma-separated (see [VK API Docs](https://vk.com/dev/messages.send) for further information)
+`uid` | **Yes** | User ID
+`msg` | **Yes** | Message text
+`attachment` | **Yes** | List of attachments, comma-separated (see [VK API Docs](https://vk.com/dev/messages.send) for further information)
 
 ###### Example
 ```js

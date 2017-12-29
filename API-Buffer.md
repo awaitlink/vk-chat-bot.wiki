@@ -20,44 +20,48 @@ Name | Description | Notes
 
 #### `text()`
 > Sets the reply message text
+
 ###### Syntax
 ```js
 $.text(txt)
 ```
 ###### Parameters
-Name | Description
----|---
-`txt` | the text to set
+Name | Required | Description
+---|---|---
+`txt` | **Yes** | the text to set
 
 #### `attach()`
 > Adds an attachment to the message
+
 ###### Syntax
 ```js
 $.attach(type, ownerId, resId)
 ```
 ###### Parameters
-Name | Description
----|---
-`type` | the type of attachment
-`ownerId` | resource owner ID
-`resId` | resource ID
+Name | Required | Description
+---|---|---
+`type` | **Yes** | the type of attachment
+`ownerId` | **Yes** | resource owner ID
+`resId` | **Yes** | resource ID
 > More information on these parameters can be found in [API Docs](https://vk.com/dev/messages.send)
 
 #### `setUid()`
 > Sets a new User ID
+
 ###### Syntax
 ```js
 $.setUid(uid)
 ```
 ###### Parameters
-Name | Description
----|---
-`uid` | new User ID
+Name | Required | Description
+---|---|---
+`uid` | **Yes** | new User ID
 
 #### `send()`
 > Sends the composed message to user
 
 > After the handler finishes its work, this method is called automatically
+
 ###### Syntax
 ```js
 $.send()
@@ -66,7 +70,8 @@ $.send()
 #### `clear()`
 > Clears the buffer and resets the User ID back to original
 
-> After calling this you can compose another message to the same user
+> For example, after calling this you can compose another message to the same user
+
 ###### Syntax
 ```js
 $.clear()
