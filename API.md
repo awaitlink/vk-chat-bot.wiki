@@ -45,14 +45,14 @@ api.call('users.get', { user_ids: 1 })
 
 ###### Syntax
 ```js
-api.scheduleCall(method, params, callback)
+api.scheduleCall(method, params[, callback])
 ```
 ###### Parameters
 Name | Required | Description
 ---|---|---
 `method` | **Yes** | Name of the method
 `params` | **Yes** | Object with required parameters, `access_token` will be added automatically
-`callback` | **Yes** | Will be called when the API request succeeds
+`callback` | **No** | Will be called when the API request succeeds
 
 ###### Example
 ```js
