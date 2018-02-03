@@ -22,7 +22,7 @@ api.call(method, params)
 Name | Required | Description
 ---|---|---
 `method` | **Yes** | Name of the method
-`params` | **Yes** | Object with required parameters, `access_token` will be added automatically
+`params` | **Yes** | Object with required parameters, `access_token` and `v` will be added automatically
 
 ###### Returns
 A Promise returned by [`request-promise`](https://www.npmjs.com/package/request-promise)
@@ -36,7 +36,11 @@ api.call('users.get', { user_ids: 1 })
       var name = userInfo.first_name
       var surname = userInfo.last_name
 
-      // ...
+      $.text(`Name: ${name} ${surname}`)
+
+      // Because the API request may finish after the handler,
+      // make sure to send() the message
+      $.send()
     })
 ```
 
@@ -62,12 +66,17 @@ api.scheduleCall('users.get', { user_ids: 1 }, (json) => {
   var name = userInfo.first_name
   var surname = userInfo.last_name
 
-  // ...
+  $.text(`Name: ${name} ${surname}`)
+
+  // Because the API request may finish after the handler,
+  // make sure to send() the message
+  $.send()
 })
 ```
 
 #### `send()`
 > Sends a message to a user via User ID
+> Note that it is easier to use the [`API Buffer`](https://github.com/sudoio/vk-chat-bot/wiki/API-Buffer) object passed to the handler to compose and send messages
 
 ###### Syntax
 ```js
@@ -75,7 +84,7 @@ api.send(uid, msg, attachment)
 ```
 ###### Parameters
 Name | Required | Description
----|---
+---|---|---
 `uid` | **Yes** | User ID
 `msg` | **Yes** | Message text
 `attachment` | **Yes** | List of attachments, comma-separated (see [VK API Docs](https://vk.com/dev/messages.send) for further information)
