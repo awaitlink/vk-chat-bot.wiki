@@ -75,7 +75,7 @@ api.scheduleCall('users.get', { user_ids: 1 }, (json) => {
 ```
 
 #### `send()`
-> Sends a message to a user via User ID
+> Sends a message to a user via User ID    
 > Note that it is easier to use the [`API Buffer`](https://github.com/sudoio/vk-chat-bot/wiki/API-Buffer) object passed to the handler to compose and send messages
 
 ###### Syntax
