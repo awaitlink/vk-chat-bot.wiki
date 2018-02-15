@@ -3,6 +3,10 @@
 > // Assuming your API Buffer object is $
 > var api = $.api
 > ```
+> Or from `bot` (after initialization):
+> ```js
+> var api = bot.behavior.api
+> ```
 
 ### Methods
 #### Contents
