@@ -4,6 +4,7 @@ Event | Description
 `message_allow` | User **allowed** sending messages to him/her
 `message_deny` | User **disallowed** sending messages to him/her
 `message_reply` | New **message sent** by community (or by the bot itself)
+`message_edit` | **Message edited** by user
 
 ### Other Events
 Event type | When handler is called
