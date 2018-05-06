@@ -66,7 +66,7 @@ Name | Type | Required | Description
 > 1. [`regex()`](#regex)
 
 #### `on()`
-> Handles various special events (see [Special events](https://github.com/sudoio/vk-chat-bot/wiki/Special-events) for more information)
+> Handles various special events (see [Special events](https://github.com/u32i64/vk-chat-bot/wiki/Special-events) for more information)
 
 ###### Syntax
 ```js
@@ -80,7 +80,7 @@ Name | Type | Required | Description
 `handler` | Function | **Yes** | The handler that will handle the event
 
 ###### Value passed to handler
-An `APIBuffer` object is passed. See [API Buffer](https://github.com/sudoio/vk-chat-bot/wiki/API-Buffer) wiki for information about using it.
+An `APIBuffer` object is passed. See [API Buffer](https://github.com/u32i64/vk-chat-bot/wiki/API-Buffer) wiki for information about using it.
 
 ###### Example
 ```js
@@ -105,7 +105,7 @@ Name | Type | Required | Description
 `handler` | Function | **Yes** | The handler that will handle messages with the specified command
 
 ###### Value passed to handler
-An `APIBuffer` object is passed. See [API Buffer](https://github.com/sudoio/vk-chat-bot/wiki/API-Buffer) wiki for information about using it.
+An `APIBuffer` object is passed. See [API Buffer](https://github.com/u32i64/vk-chat-bot/wiki/API-Buffer) wiki for information about using it.
 
 ###### Example
 ```js
@@ -134,7 +134,7 @@ Name | Type | Required | Description
 `handler` | Function | **Yes** | The handler that will handle messages when the message matches the regex
 
 ###### Value passed to handler
-An `APIBuffer` object is passed. See [API Buffer](https://github.com/sudoio/vk-chat-bot/wiki/API-Buffer) wiki for information about using it.
+An `APIBuffer` object is passed. See [API Buffer](https://github.com/u32i64/vk-chat-bot/wiki/API-Buffer) wiki for information about using it.
 
 ###### Example
 ```js

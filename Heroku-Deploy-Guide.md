@@ -6,21 +6,21 @@ This guide will walk you step-by-step through creating your own chat bot for a c
 - After completing the registration process, visit your [Heroku Dashboard](https://dashboard.heroku.com/apps).
 - Create a **new app** with any name that is available.
 
-![New App](https://github.com/sudoio/vk-chat-bot/raw/master/heroku_guide/img/new-app.png)
+![New App](https://github.com/u32i64/vk-chat-bot/raw/master/heroku_guide/img/new-app.png)
 
-![New App Dialog](https://github.com/sudoio/vk-chat-bot/raw/master/heroku_guide/img/new-app-dialog.png)
+![New App Dialog](https://github.com/u32i64/vk-chat-bot/raw/master/heroku_guide/img/new-app-dialog.png)
 
 ## 2. Setting up a VK community
 - Visit [vk.com/groups](https://vk.com/groups), click `Create community`, and fill in the details:
 
-![Create a community](https://github.com/sudoio/vk-chat-bot/raw/master/heroku_guide/img/new-community.png)
+![Create a community](https://github.com/u32i64/vk-chat-bot/raw/master/heroku_guide/img/new-community.png)
 
 - In your community, go to `⋅⋅⋅` -> `Manage community`.
 - Go to `Messages` tab, and **enable** community messages.
 - Go to `Settings` -> `API usage`.
 - Create a **new access token** by clicking `Create token`. Make sure to check these boxes:
 
-![New Token](https://github.com/sudoio/vk-chat-bot/raw/master/heroku_guide/img/new-token.png)
+![New Token](https://github.com/u32i64/vk-chat-bot/raw/master/heroku_guide/img/new-token.png)
 - **Save** your new **token** somewhere.
 - Now switch to the `Callback API` -> `Server settings` tab.
 - In the `Secret key` field, enter **your own** random combination of characters.
@@ -28,7 +28,7 @@ This guide will walk you step-by-step through creating your own chat bot for a c
 - Go back to `Server settings` tab and enter in the `URL` field: **https://**`your-app-name`**.herokuapp.com/** (Replace `your-app-name` with the name you specified when creating a new Heroku app in **step 1**).
 - **Don't** press `Confirm` and **don't** close this page yet.
 
-![Callback API settings](https://github.com/sudoio/vk-chat-bot/raw/master/heroku_guide/img/callback-api.png)
+![Callback API settings](https://github.com/u32i64/vk-chat-bot/raw/master/heroku_guide/img/callback-api.png)
 
 ## 3. Setting up environment variables in Heroku
 
@@ -48,7 +48,7 @@ Variable name | Description | Example value
 
 ```bash
 # Clone the example repository
-git clone https://github.com/sudoio/vk-chat-bot-example.git
+git clone https://github.com/u32i64/vk-chat-bot-example.git
 
 # Go inside the newly-created folder
 cd vk-chat-bot-example
@@ -69,16 +69,16 @@ git push heroku master
 ```
 [i] Server is listening on port 12345.
 ```
-If something is not working, feel free to [open an issue](https://github.com/sudoio/vk-chat-bot/issues) on GitHub.
+If something is not working, feel free to [open an issue](https://github.com/u32i64/vk-chat-bot/issues) on GitHub.
 - Now go back to VK's **Callback API settings**, and press the `Confirm` button.
 - Also, in the `Event types` tab, **check** the following boxes:
 
-![Event types](https://github.com/sudoio/vk-chat-bot/raw/master/heroku_guide/img/event-types.png)
+![Event types](https://github.com/u32i64/vk-chat-bot/raw/master/heroku_guide/img/event-types.png)
 
 ## 6. Ready!
 - Congratulations, you have just made your own VK chat bot!
 
 ## 7. What's next?
-- Take a look at other pages of the [wiki](https://github.com/sudoio/vk-chat-bot/wiki) - to understand how the bot works
-- Change or implement new behavior in your bot - see [Setting Behavior](https://github.com/sudoio/vk-chat-bot/wiki/Chat-Bot#setting-behavior) wiki
-- If you have any questions, feature requests or bugs - post an [issue](https://github.com/sudoio/vk-chat-bot/issues)
+- Take a look at other pages of the [wiki](https://github.com/u32i64/vk-chat-bot/wiki) - to understand how the bot works
+- Change or implement new behavior in your bot - see [Setting Behavior](https://github.com/u32i64/vk-chat-bot/wiki/Chat-Bot#setting-behavior) wiki
+- If you have any questions, feature requests or bugs - post an [issue](https://github.com/u32i64/vk-chat-bot/issues)
