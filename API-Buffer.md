@@ -4,7 +4,7 @@
 Name | Description | Notes
 ---|---|---
 `$.msg` | Incoming user message | If `cmd()` handler, contains message without `cmd_prefix` and the command itself
-`$.uid` | Current User ID | You can change this using [`setUid()`](#setuid) method, the original User ID is available in `$.obj.user_id`
+`$.uid` | Current Peer ID | You can change this using [`setUid()`](#setuid) method, the original Peer ID is available in `$.obj.peer_id`
 
 `$.api` | [`API`](https://github.com/u32i64/vk-chat-bot/wiki/API) Object |
 `$.obj` | Full object passed by Callback API | If `message_new` or `no_match` event, this is a [Private message object](https://vk.com/dev/objects/message). Else, see [Callback API docs](https://vk.com/dev/callback_api) or [Groups Events docs](https://vk.com/dev/groups_events) for more information.
