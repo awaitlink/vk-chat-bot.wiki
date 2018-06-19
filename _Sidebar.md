@@ -1,3 +1,5 @@
+###### [Home](https://github.com/u32i64/vk-chat-bot/wiki)
+
 ###### Getting Started
 - [`README.md`](https://github.com/u32i64/vk-chat-bot/blob/master/README.md)
 - [Heroku Deploy Guide](https://github.com/u32i64/vk-chat-bot/wiki/Heroku-Deploy-Guide)
