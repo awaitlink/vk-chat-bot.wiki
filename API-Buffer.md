@@ -4,7 +4,7 @@
 Name | Description | Notes
 ---|---|---
 `$.msg` | Incoming user message | If `cmd()` handler, contains message without `cmd_prefix` and the command itself
-`$.uid` | Current Peer ID | You can change this using [`setUid()`](#setuid) method, the original Peer ID is available in `$.obj.peer_id`
+`$.pid` | Current Peer ID | You can change this using [`setPid()`](#setpid) method, the original Peer ID is available in `$.obj.peer_id`
 `$.api` | [`API`](https://github.com/u32i64/vk-chat-bot/wiki/API) Object |
 `$.obj` | Full object passed by Callback API | If `message_new` or `no_match` event, this is a [Private message object](https://vk.com/dev/objects/message). Else, see [Callback API docs](https://vk.com/dev/callback_api) or [Groups Events docs](https://vk.com/dev/groups_events) for more information.
 `$.eventType` | Name of the event |
@@ -13,7 +13,7 @@ Name | Description | Notes
 ##### Contents
 - [`text()`](#text)
 - [`attach()`](#attach)
-- [`setUid()`](#setuid)
+- [`setPid()`](#setpid)
 - [`send()`](#send)
 - [`clear()`](#clear)
 
@@ -45,17 +45,17 @@ Name | Required | Description
 `resId` | **Yes** | resource ID
 > More information on these parameters can be found in [API Docs](https://vk.com/dev/messages.send)
 
-#### `setUid()`
-> Sets a new User ID
+#### `setPid()`
+> Sets a new Peer ID
 
 ###### Syntax
 ```js
-$.setUid(uid)
+$.setPid(pid)
 ```
 ###### Parameters
 Name | Required | Description
 ---|---|---
-`uid` | **Yes** | new User ID
+`pid` | **Yes** | new Peer ID
 
 #### `send()`
 > Sends the composed message to user
