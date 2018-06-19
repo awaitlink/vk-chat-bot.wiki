@@ -24,6 +24,7 @@ This guide will walk you step-by-step through creating your own chat bot for a c
 ![New Token](https://github.com/u32i64/vk-chat-bot/raw/master/heroku_guide/img/new-token.png)
 - **Save** your new **token** somewhere.
 - Now switch to the `Callback API` -> `Server settings` tab.
+- Set the API version to `5.80`.
 - In the `Secret key` field, enter **your own** random combination of characters.
 - Click `Save` below that field.
 - Go back to `Server settings` tab and enter in the `URL` field: **https://**`your-app-name`**.herokuapp.com/** (Replace `your-app-name` with the name you specified when creating a new Heroku app in **step 1**).
