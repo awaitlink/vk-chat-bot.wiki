@@ -38,7 +38,7 @@ Name | Type | Required | Description
 ###### Params object
 Property name | Type | Required | Description
 ---|---|---|---
-`vk_api_key` | String | **Yes** | A VK community API key
+`vk_token` | String | **Yes** | A VK community API token
 `confirmation_token` | String | **Yes** | Confirmation token from Callback API settings
 `group_id` | String or Number | **Yes** | Group ID from Callback API settings
 `secret` | String | **Yes** | Secret key can be set in Callback API settings
@@ -94,15 +94,15 @@ bot.on('no_match', ($) => {
 
 ###### Syntax
 ```js
-bot.cmd(command_name[, description], handler)
+bot.cmd(command_name, handler [, description])
 ```
 
 ###### Parameters
 Name | Type | Required | Description
 ---|---|---|---
 `command_name` | String | **Yes** | The command you want to handle
-`description` | String | No | Command description. You can get the complete help message with all commands using the [`help()`](#help) method
 `handler` | Function | **Yes** | The handler that will handle messages with the specified command
+`description` | String | No | Command description. You can get the complete help message with all commands using the [`help()`](#help) method
 
 ###### Value passed to handler
 An `APIBuffer` object is passed. See [API Buffer](https://github.com/u32i64/vk-chat-bot/wiki/API-Buffer) wiki for information about using it.

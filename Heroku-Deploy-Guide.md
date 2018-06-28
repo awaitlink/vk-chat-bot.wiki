@@ -40,8 +40,8 @@ Variable name | Description | Example value
 --- | --- | ---
 `VK_API_KEY` | The **token** you saved earlier into somewhere | -
 `SECRET` | **Secret key** | `njf4890n39_4f_39fj`
-`GROUP_ID` | **Number** that comes after `"group_id":` | `157869221`
-`CONFIRMATION_TOKEN` | **String** that comes after `String to be returned:` | `f2111701`
+`GROUP_ID` | **Number** that comes after `"group_id":` | `123456789`
+`CONFIRMATION_TOKEN` | **String** that comes after `String to be returned:` | `f1234567`
 
 ## 4. Creating the bot
 
@@ -62,12 +62,12 @@ heroku login
 heroku git:remote -a some-random-chat-bot
 
 # Finally, push the bot to Heroku
-git push heroku master
+git push -u heroku master
 ```
 
 ## 5. Final steps
 - Go to your app's **logs** (in Heroku app dashboard -> `More` -> `View logs`)
-- If you see a **log message** like one below, then the bot has launched successfully:
+- If you see a **log message** like the one below, then the bot has launched successfully:
 ```
 [i] Server is listening on port 12345.
 ```
@@ -83,4 +83,4 @@ If something is not working, feel free to [open an issue](https://github.com/u32
 ## 7. What's next?
 - Take a look at other pages of the [wiki](https://github.com/u32i64/vk-chat-bot/wiki) - to understand how the bot works
 - Change or implement new behavior in your bot - see [Setting Behavior](https://github.com/u32i64/vk-chat-bot/wiki/Chat-Bot#setting-behavior) wiki
-- If you have any questions, feature requests or bugs - post an [issue](https://github.com/u32i64/vk-chat-bot/issues)
+- If you have any questions, feature requests or bugs - create an [issue](https://github.com/u32i64/vk-chat-bot/issues)
