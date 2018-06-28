@@ -84,7 +84,7 @@ An `APIBuffer` object is passed. See [API Buffer](https://github.com/u32i64/vk-c
 
 ###### Example
 ```js
-bot.on('no_match', ($) => {
+bot.on('no_match', $ => {
   $.text('I don\'t know how to respond to your message.')
 })
 ```
@@ -109,11 +109,11 @@ An `APIBuffer` object is passed. See [API Buffer](https://github.com/u32i64/vk-c
 
 ###### Example
 ```js
-bot.cmd('test', ($) => {
+bot.cmd('test', $ => {
   $.text(`Test success! Your message content was: ${$.msg}.`)
 }, 'sure thing tests something')
 
-bot.cmd('help', ($) => {
+bot.cmd('help', $ => {
   // bot.help() returns the help message
   $.text('Test Bot' + bot.help())
 }, 'shows the help message')
@@ -138,7 +138,7 @@ An `APIBuffer` object is passed. See [API Buffer](https://github.com/u32i64/vk-c
 
 ###### Example
 ```js
-bot.regex(/h(i|ello|ey)/i, ($) => {
+bot.regex(/h(i|ello|ey)/i, $ => {
   $.text('Hello, I am a test bot. You said: ' + $.msg)
 })
 ```
