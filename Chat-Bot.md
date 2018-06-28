@@ -109,14 +109,14 @@ An `APIBuffer` object is passed. See [API Buffer](https://github.com/u32i64/vk-c
 
 ###### Example
 ```js
-bot.cmd('test', 'sure thing tests something', ($) => {
+bot.cmd('test', ($) => {
   $.text(`Test success! Your message content was: ${$.msg}.`)
-})
+}, 'sure thing tests something')
 
-bot.cmd('help', 'shows the help message', ($) => {
+bot.cmd('help', ($) => {
   // bot.help() returns the help message
   $.text('Test Bot' + bot.help())
-})
+}, 'shows the help message')
 ```
 
 #### `regex()`
