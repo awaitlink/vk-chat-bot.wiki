@@ -11,12 +11,20 @@ Name | Description | Notes
 
 ### Methods
 ##### Contents
+- [`noAutoSend()`](#noautosend)
 - [`text()`](#text)
 - [`attach()`](#attach)
 - [`setPid()`](#setpid)
 - [`send()`](#send)
 - [`clear()`](#clear)
 
+#### `noAutoSend()`
+> Prevents this handler from sending the message automatically after it finishes
+
+###### Syntax
+```js
+$.noAutoSend()
+```
 
 #### `text()`
 > Sets the reply message text
@@ -35,7 +43,7 @@ Name | Required | Description
 
 ###### Syntax
 ```js
-$.attach(type, ownerId, resId)
+$.attach(type, ownerId, resId, accessKey)
 ```
 ###### Parameters
 Name | Required | Description
@@ -43,7 +51,9 @@ Name | Required | Description
 `type` | **Yes** | the type of attachment
 `ownerId` | **Yes** | resource owner ID
 `resId` | **Yes** | resource ID
-> More information on these parameters can be found in [API Docs](https://vk.com/dev/messages.send)
+`accessKey` | No | resource access key, if needed. See [Access Key](https://vk.com/dev/access_key) page in API docs for more information
+
+> More information on these parameters can be found in [API docs](https://vk.com/dev/messages.send)
 
 #### `setPid()`
 > Sets a new Peer ID
