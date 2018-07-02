@@ -17,6 +17,7 @@
   - [`cmd()`](#cmd)
   - [`regex()`](#regex)
 - [Other](#other)
+  - [`noEventWarnings()`](#noeventwarnings)
   - [`help()`](#help)
 
 ## Initialization
@@ -144,6 +145,14 @@ bot.regex(/h(i|ello|ey)/i, $ => {
 ```
 
 ## Other
+#### `noEventWarnings()`
+> Do not warn about missing event handlers
+
+###### Syntax
+```js
+bot.noEventWarnings()
+```
+
 #### `help()`
 > Returns a help message containing all commands' descriptions (defined with [`cmd()`](#cmd))
 
