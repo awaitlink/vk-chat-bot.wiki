@@ -39,7 +39,7 @@ This guide will walk you step-by-step through creating your own chat bot for a c
 Variable name | Description | Example value
 --- | --- | ---
 `VK_API_KEY` | The **token** you saved earlier into somewhere | -
-`SECRET` | **Secret key** | `njf4890n39_4f_39fj`
+`SECRET` | **Secret key** | `r4nd0m_53cr37_k3y`
 `GROUP_ID` | **Number** that comes after `"group_id":` | `123456789`
 `CONFIRMATION_TOKEN` | **String** that comes after `String to be returned:` | `f1234567`
 
