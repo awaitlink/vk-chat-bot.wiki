@@ -61,13 +61,13 @@ Name | Type | Required | Description
 ## Setting behavior
 
 > Only one handler will be called for a message.    
-> Handlers will be searched in this order:
-> 1. [`on()`](#on)
+> Handlers for `message_new` will be searched in this order:
 > 1. [`cmd()`](#cmd)
 > 1. [`regex()`](#regex)
 
 #### `on()`
-> Handles various special events (see [Special events](https://github.com/u32i64/vk-chat-bot/wiki/Special-events) for more information)
+> Handles various special events (see [Special events](https://github.com/u32i64/vk-chat-bot/wiki/Special-events) for more information)    
+> Does not work for `message_new`, as it is handled by [`cmd()`](#cmd) and [`regex()`](#regex)
 
 ###### Syntax
 ```js
@@ -81,7 +81,7 @@ Name | Type | Required | Description
 `handler` | Function | **Yes** | The handler that will handle the event
 
 ###### Value passed to handler
-An `APIBuffer` object is passed. See [API Buffer](https://github.com/u32i64/vk-chat-bot/wiki/API-Buffer) wiki for information about using it.
+A `Context` object is passed. See [Context](https://github.com/u32i64/vk-chat-bot/wiki/Context) wiki for information about using it.
 
 ###### Example
 ```js
@@ -106,7 +106,7 @@ Name | Type | Required | Description
 `description` | String | No | Command description. You can get the complete help message with all commands using the [`help()`](#help) method
 
 ###### Value passed to handler
-An `APIBuffer` object is passed. See [API Buffer](https://github.com/u32i64/vk-chat-bot/wiki/API-Buffer) wiki for information about using it.
+A `Context` object is passed. See [Context](https://github.com/u32i64/vk-chat-bot/wiki/Context) wiki for information about using it.
 
 ###### Example
 ```js
@@ -135,7 +135,7 @@ Name | Type | Required | Description
 `handler` | Function | **Yes** | The handler that will handle messages when the message matches the regex
 
 ###### Value passed to handler
-An `APIBuffer` object is passed. See [API Buffer](https://github.com/u32i64/vk-chat-bot/wiki/API-Buffer) wiki for information about using it.
+A `Context` object is passed. See [Context](https://github.com/u32i64/vk-chat-bot/wiki/Context) wiki for information about using it.
 
 ###### Example
 ```js

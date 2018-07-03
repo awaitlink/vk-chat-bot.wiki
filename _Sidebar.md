@@ -6,7 +6,7 @@
 
 ###### Behavior setup
 - [Setting behavior](https://github.com/u32i64/vk-chat-bot/wiki/Chat-Bot#setting-behavior)
-- [`APIBuffer`](https://github.com/u32i64/vk-chat-bot/wiki/API-Buffer)
+- [`Context`](https://github.com/u32i64/vk-chat-bot/wiki/Context)
 
 ###### Advanced chat bots
 - [`ChatBot`](https://github.com/u32i64/vk-chat-bot/wiki/Chat-Bot)

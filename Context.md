@@ -1,4 +1,4 @@
-> Assuming your `API Buffer` object is `$`
+> Assuming your `Context` object is `$`
 
 ### Properties
 Name | Description | Notes
@@ -6,7 +6,7 @@ Name | Description | Notes
 `$.msg` | Incoming user message | If `cmd()` handler, contains message without `cmd_prefix` and the command itself
 `$.pid` | Current Peer ID | You can change this using [`setPid()`](#setpid) method, the original Peer ID is available in `$.obj.peer_id`
 `$.api` | [`API`](https://github.com/u32i64/vk-chat-bot/wiki/API) Object |
-`$.obj` | Full object passed by Callback API | If `message_new` or `no_match` event, this is a [Private message object](https://vk.com/dev/objects/message). Else, see [Callback API docs](https://vk.com/dev/callback_api) or [Groups Events docs](https://vk.com/dev/groups_events) for more information.
+`$.obj` | Full object passed by Callback API | If `message_new`, `message_reply`, `message_edit` or `no_match` event, this is a [Private message object](https://vk.com/dev/objects/message). Else, see [Callback API docs](https://vk.com/dev/callback_api) or [Groups Events docs](https://vk.com/dev/groups_events) for more information.
 `$.eventType` | Name of the event |
 
 ### Methods
@@ -68,18 +68,21 @@ Name | Required | Description
 `pid` | **Yes** | new Peer ID
 
 #### `send()`
-> Sends the composed message to user
-
+> ***`async`***
+>
+> Sends the composed message to user    
 > After the handler finishes its work, this method is called automatically
 
 ###### Syntax
 ```js
-$.send()
+/* Only in async functions *
+ * |                       *
+-----                      */
+await $.send()
 ```
 
 #### `clear()`
-> Clears the buffer and resets the User ID back to original
-
+> Clears the buffer and resets the User ID back to original    
 > For example, after calling this you can compose another message to the same user
 
 ###### Syntax

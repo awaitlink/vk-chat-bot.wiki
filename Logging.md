@@ -1,8 +1,8 @@
 Icon | Color | Meaning | Description
 --- | --- | --- | ---
 `[i]` | Green | Information | Just information
-`[!]` | Yellow | Warning | Warning!
-`[!!]` | Red | Error | An error happened
+`[!]` | Yellow | Warning | Warnings, or non-fatal errors (e.g. errors in handlers)
+`[!!]` | Red | Error | An error happened (most likely during initialization)
 `[<]` | Regular | Response | The bot responded with a confirmation token
 
 Also, the bot logs statistics each **~10s**:

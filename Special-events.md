@@ -11,3 +11,4 @@ Event | Description
 Event type | When handler is called
 ---|---
 `no_match` | When no matching `cmd()` or `regex()` handler is found
+`handler_error` | If an error is thrown in a handler
