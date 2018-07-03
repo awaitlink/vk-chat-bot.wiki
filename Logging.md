@@ -5,10 +5,10 @@ Icon | Color | Meaning | Description
 `[!!]` | Red | Error | An error happened (most likely during initialization)
 `[<]` | Regular | Response | The bot responded with a confirmation token
 
-Also, the bot logs statistics each **~10s**:
+Also, the bot logs statistics each **~10s** (if the statistics changed):
 
 ```bash
-[up:70.256s] rx:32 tx:16 | allow/deny:5/0 typing:3 new:7 edit:1 reply:16 | no match 0
+[up:70.256s] rx:32 tx:16 | allow/deny:5/0 typing:3 new:7 edit:1 reply:16 | no_match:0 err:0
 ```
 
 ###### General statistics
@@ -33,4 +33,5 @@ Statistics | Description
 
 Statistics | Description
 --- | ---
-`no match` | `no_match` events
+`no_match` | `no_match` events
+`err` | `handler_error` events
