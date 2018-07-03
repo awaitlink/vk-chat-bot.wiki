@@ -42,6 +42,7 @@ Variable name | Description | Example value
 `SECRET` | **Secret key** | `r4nd0m_53cr37_k3y`
 `GROUP_ID` | **Number** that comes after `"group_id":` | `123456789`
 `CONFIRMATION_TOKEN` | **String** that comes after `String to be returned:` | `f1234567`
+`CMD_PREFIX` | Any command prefix | `/`
 
 ## 4. Creating the bot
 
