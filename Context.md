@@ -8,7 +8,7 @@ Name | Description | Notes
 `$.api` | [`API`](https://github.com/u32i64/vk-chat-bot/wiki/API) Object |
 `$.obj` | Full object passed by Callback API | If `message_new`, `message_reply`, `message_edit` or `no_match` event, this is a [Private message object](https://vk.com/dev/objects/message). Else, see [Callback API docs](https://vk.com/dev/callback_api) or [Groups Events docs](https://vk.com/dev/groups_events) for more information.
 `$.eventType` | Name of the event |
-`$.kbd` | Object, contains the `Keyboard` and `Button` classes and `colors` object | See [`keyboard()`](#keyboard) and [`removeKeyboard()`](#removekeyboard) methods or [`Keyboard`](https://github.com/u32i64/vk-chat-bot/wiki/Keyboard) wiki page for more details
+`$.kbd` | Object, contains the [`Keyboard`](https://github.com/u32i64/vk-chat-bot/wiki/Keyboard#keyboard-class) and [`Button`](https://github.com/u32i64/vk-chat-bot/wiki/Keyboard#button-class) classes and `colors` object | See [`keyboard()`](#keyboard) and [`removeKeyboard()`](#removekeyboard) methods or [`Keyboard`](https://github.com/u32i64/vk-chat-bot/wiki/Keyboard) wiki page for more details
 
 
 ### Methods
