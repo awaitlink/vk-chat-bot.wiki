@@ -13,6 +13,7 @@ This will teach you how to setup the bot's behavior.
 #### Advanced chat bots
 Want to create more powerful and advanced chat bots? You're in the right place.
 - [`ChatBot`](https://github.com/u32i64/vk-chat-bot/wiki/Chat-Bot)
+- [`Keyboard`](https://github.com/u32i64/vk-chat-bot/wiki/Keyboard)
 - [Special events](https://github.com/u32i64/vk-chat-bot/wiki/Special-events)
 - [`API`](https://github.com/u32i64/vk-chat-bot/wiki/API)
 
