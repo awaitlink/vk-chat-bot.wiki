@@ -88,18 +88,19 @@ bot.cmd('info', async $ => {
 > ***`async`***
 >
 > Sends a message to a user via User ID    
-> **Note that it is easier to use the [`Context`](https://github.com/u32i64/vk-chat-bot/wiki/Context) object passed to handlers to compose and send messages**
+> **Note that it is much easier to use the [`Context`](https://github.com/u32i64/vk-chat-bot/wiki/Context) object passed to handlers to compose and send messages, keyboards and attachments**
 
 ###### Syntax
 ```js
-api.send(uid, msg, attachment)
+api.send(pid, message, attachment [, keyboard])
 ```
 ###### Parameters
 Name | Required | Description
 ---|---|---
-`uid` | **Yes** | User ID
+`pid` | **Yes** | Peer ID
 `msg` | **Yes, if no `attachment`** | Message text
 `attachment` | **Yes, if no `msg`** | List of attachments, comma-separated (see [VK API Docs](https://vk.com/dev/messages.send) for further information)
+`keyboard` | **No** | JSON string of the keyboard
 
 ###### Example
 ```js

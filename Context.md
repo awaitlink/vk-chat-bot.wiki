@@ -8,15 +8,67 @@ Name | Description | Notes
 `$.api` | [`API`](https://github.com/u32i64/vk-chat-bot/wiki/API) Object |
 `$.obj` | Full object passed by Callback API | If `message_new`, `message_reply`, `message_edit` or `no_match` event, this is a [Private message object](https://vk.com/dev/objects/message). Else, see [Callback API docs](https://vk.com/dev/callback_api) or [Groups Events docs](https://vk.com/dev/groups_events) for more information.
 `$.eventType` | Name of the event |
+`$.kbd` | Object, contains the `Keyboard` and `Button` classes and `colors` object | See [`keyboard()`](#keyboard) and [`removeKeyboard()`](#removekeyboard) methods or [`Keyboard`](https://github.com/u32i64/vk-chat-bot/wiki/Keyboard) wiki page for more details
+
 
 ### Methods
 ##### Contents
+- [`keyboard()`](#keyboard)
+- [`removeKeyboard()`](#removekeyboard)
 - [`noAutoSend()`](#noautosend)
 - [`text()`](#text)
 - [`attach()`](#attach)
 - [`setPid()`](#setpid)
 - [`send()`](#send)
 - [`clear()`](#clear)
+
+#### `keyboard()`
+> Attaches a keyboard
+
+###### Syntax
+```js
+$.keyboard(keyboard)
+```
+
+###### Parameters
+Name | Required | Description
+---|---|---
+`keyboard` | **Yes** | [`Keyboard`](https://github.com/u32i64/vk-chat-bot/wiki/Keyboard) object
+
+###### Example
+```js
+bot.cmd('keyboard', $ => {
+  var Keyboard = $.kbd.Keyboard
+  var Button = $.kbd.Button
+  var colors = $.kbd.colors
+
+  // Set 'true' instead of 'false' to make it disapper after a button was pressed
+  var kbd = new Keyboard([
+    // Rows
+    [
+      new Button('Default'),
+      new Button('Primary', colors.primary),
+      new Button('Negative', colors.negative),
+      new Button('Positive', colors.positive)
+    ],
+    [
+      new Button('Maximum rows is 10, columns - 4.')
+    ],
+  ], false)
+
+  $.text('Here is your keyboard, as promised.')
+  $.keyboard(kbd)
+}, 'demo keyboard')
+```
+
+#### `removeKeyboard()`
+> Removes a keyboard (essentially attaches a keyboard with no buttons)    
+> A message with a keyboard with no buttons has to be sent in order for the keyboard to disappear
+
+###### Syntax
+```js
+$.removeKeyboard()
+```
 
 #### `noAutoSend()`
 > Prevents this handler from sending the message automatically after it finishes
