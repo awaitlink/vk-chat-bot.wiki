@@ -1,10 +1,12 @@
 > The full keyboard example is located on the [Context](https://github.com/u32i64/vk-chat-bot/wiki/Context#keyboard) wiki page
 >
-> Get the `Keyboard` and `Button` classes and `colors` object from the `Context` object (assuming your `Context` object is `$`):
+> Get the `Keyboard` and `Button` classes and `colors` object from the `vk` object:
 > ```js
-> var Keyboard = $.kbd.Keyboard
-> var Button = $.kbd.Button
-> var colors = $.kbd.colors
+> const vk = require('vk-chat-bot')
+>
+> var Keyboard = vk.kbd.Keyboard
+> var Button = vk.kbd.Button
+> var colors = vk.kbd.colors
 > ```
 
 ### `Keyboard` class

@@ -3,24 +3,26 @@
 ### Properties
 Name | Description | Notes
 ---|---|---
-`$.msg` | Incoming user message | If `cmd()` handler, contains message without `cmd_prefix` and the command itself
+`$.msg` | Incoming user message | If `cmd()` handler, contains message without `cmd_prefix` and the command
 `$.pid` | Current Peer ID | You can change this using [`setPid()`](#setpid) method, the original Peer ID is available in `$.obj.peer_id`
 `$.api` | [`API`](https://github.com/u32i64/vk-chat-bot/wiki/API) Object |
 `$.obj` | Full object passed by Callback API | If `message_new`, `message_reply`, `message_edit` or `no_match` event, this is a [Private message object](https://vk.com/dev/objects/message). Else, see [Callback API docs](https://vk.com/dev/callback_api) or [Groups Events docs](https://vk.com/dev/groups_events) for more information.
 `$.eventType` | Name of the event |
-`$.kbd` | Object, contains the `Keyboard` and `Button` classes and `colors` object | See [`keyboard()`](#keyboard) and [`removeKeyboard()`](#removekeyboard) methods or [`Keyboard`](https://github.com/u32i64/vk-chat-bot/wiki/Keyboard) wiki page for more details
 
 
 ### Methods
 ##### Contents
-- [`keyboard()`](#keyboard)
-- [`removeKeyboard()`](#removekeyboard)
-- [`noAutoSend()`](#noautosend)
-- [`text()`](#text)
-- [`attach()`](#attach)
-- [`setPid()`](#setpid)
-- [`send()`](#send)
-- [`clear()`](#clear)
+- Keyboard methods
+  - [`keyboard()`](#keyboard)
+  - [`removeKeyboard()`](#removekeyboard)
+- Sending messages
+  - [`text()`](#text)
+  - [`attach()`](#attach)
+  - [`send()`](#send)
+- Other
+  - [`clear()`](#clear)
+  - [`noAutoSend()`](#noautosend)
+  - [`setPid()`](#setpid)
 
 #### `keyboard()`
 > Attaches a keyboard
@@ -37,11 +39,11 @@ Name | Required | Description
 
 ###### Example
 ```js
-bot.cmd('keyboard', $ => {
-  var Keyboard = $.kbd.Keyboard
-  var Button = $.kbd.Button
-  var colors = $.kbd.colors
+var Keyboard = vk.kbd.Keyboard
+var Button = vk.kbd.Button
+var colors = vk.kbd.colors
 
+core.cmd('keyboard', $ => {
   // Set 'true' instead of 'false' to make it disapper after a button was pressed
   var kbd = new Keyboard([
     // Rows
@@ -68,14 +70,6 @@ bot.cmd('keyboard', $ => {
 ###### Syntax
 ```js
 $.removeKeyboard()
-```
-
-#### `noAutoSend()`
-> Prevents this handler from sending the message automatically after it finishes
-
-###### Syntax
-```js
-$.noAutoSend()
 ```
 
 #### `text()`
@@ -107,18 +101,6 @@ Name | Required | Description
 
 > More information on these parameters can be found in [API docs](https://vk.com/dev/messages.send)
 
-#### `setPid()`
-> Sets a new Peer ID
-
-###### Syntax
-```js
-$.setPid(pid)
-```
-###### Parameters
-Name | Required | Description
----|---|---
-`pid` | **Yes** | new Peer ID
-
 #### `send()`
 > ***`async`***
 >
@@ -141,3 +123,23 @@ await $.send()
 ```js
 $.clear()
 ```
+
+#### `noAutoSend()`
+> Prevents this handler from sending the message automatically after it finishes
+
+###### Syntax
+```js
+$.noAutoSend()
+```
+
+#### `setPid()`
+> Sets a new Peer ID
+
+###### Syntax
+```js
+$.setPid(pid)
+```
+###### Parameters
+Name | Required | Description
+---|---|---
+`pid` | **Yes** | new Peer ID

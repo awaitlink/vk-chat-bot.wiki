@@ -1,11 +1,11 @@
-> You can get the `API` object from `Context` object:
+> You can get the `API` object from a `Context` object:
 > ```js
 > // Assuming your Context object is $
 > var api = $.api
 > ```
-> Or from `bot` (after initialization):
+> Or from `core` (after initialization with [`vk.bot()`](https://github.com/u32i64/vk-chat-bot/wiki/Main#bot)):
 > ```js
-> var api = bot.behavior.api
+> var api = core.api
 > ```
 
 ### Methods
@@ -35,7 +35,7 @@ Promise returned by [`request-promise`](https://www.npmjs.com/package/request-pr
 
 ###### Example
 ```js
-bot.cmd('info', async $ => {
+core.cmd('info', async $ => {
   var uid = $.obj.from_id
 
   // Call VK API to get information about the user
@@ -70,7 +70,7 @@ Promise, which resolves with `json.response` when the request is completed and a
 
 ###### Example
 ```js
-bot.cmd('info', async $ => {
+core.cmd('info', async $ => {
   var uid = $.obj.from_id
 
   // Call VK API to get information about the user
