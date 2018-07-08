@@ -83,5 +83,5 @@ If something is not working, feel free to [open an issue](https://github.com/u32
 
 ## 7. What's next?
 - Take a look at other pages of the [wiki](https://github.com/u32i64/vk-chat-bot/wiki) - to understand how the bot works
-- Change or implement new behavior in your bot - see [Setting Behavior](https://github.com/u32i64/vk-chat-bot/wiki/Chat-Bot#setting-behavior) wiki
+- Change or implement new behavior in your bot - see [`Core`](https://github.com/u32i64/vk-chat-bot/wiki/Core) wiki
 - If you have any questions, feature requests or bugs - create an [issue](https://github.com/u32i64/vk-chat-bot/issues)
