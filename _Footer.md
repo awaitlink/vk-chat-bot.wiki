@@ -1,4 +1,4 @@
-Latest `vk-chat-bot` version: [![loading...](https://img.shields.io/npm/v/vk-chat-bot.svg?style=flat-square)](https://www.npmjs.com/package/vk-chat-bot).   
+Latest `vk-chat-bot` version: [![loading...](https://img.shields.io/npm/v/vk-chat-bot.svg?style=flat-square)](https://www.npmjs.com/package/vk-chat-bot)    
 This wiki is up-to-date with: **`v10.0.4`**
 
 - [🔝 Back to top](#)
