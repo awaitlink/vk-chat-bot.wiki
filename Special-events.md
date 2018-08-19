@@ -10,5 +10,6 @@ Event | Description
 ### Other Events
 Event type | When handler is called
 ---|---
+`start` | If the message's payload is `{"command": "start"}` (when user presses the `Start` button)
 `no_match` | When no matching [`cmd()`](https://github.com/u32i64/vk-chat-bot/wiki/Core#cmd) or [`regex()`](https://github.com/u32i64/vk-chat-bot/wiki/Core#regex) handler is found
 `handler_error` | If an error is thrown in a handler

@@ -15,11 +15,11 @@ This guide will walk you step-by-step through creating your own chat bot for a c
 
 ![Create a community](https://github.com/u32i64/vk-chat-bot/raw/master/images/heroku_guide/new-community.png)
 
-- In your community, go to `⋅⋅⋅` -> `Manage community`.
+- In your community, go to `Manage`.
 - Go to `Messages` tab, and **enable** community messages.
-- In `Messages` -> `Bot settings` enable `Bot abilities`.
+- In `Messages` -> `Bot settings` enable `Bot abilities`, and then enable `Add start button`.
 - Go to `Settings` -> `API usage`.
-- Create a **new access token** by clicking `Create token`. Make sure to check these boxes:
+- Create a **new access token** by clicking `Create token`. Make sure to check this box:
 
 ![New Token](https://github.com/u32i64/vk-chat-bot/raw/master/images/heroku_guide/new-token.png)
 - **Save** your new **token** somewhere.

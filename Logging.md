@@ -7,8 +7,8 @@ Icon | Color | Meaning | Description
 
 Also, the bot logs statistics each **~10s** (if the statistics changed):
 
-```bash
-[up:70.256s] rx:32 tx:16 | allow/deny:5/0 typing:3 new:7 edit:1 reply:16 | no_match:0 err:0
+```console
+[up:70.425s] rx:32 tx:16 | allow/deny:5/0 typing:3 new:7(start:2) edit:1 | reply:16 | no_match:0 err:0
 ```
 
 ###### General statistics
@@ -33,5 +33,6 @@ Statistics | Description
 
 Statistics | Description
 --- | ---
+`start` | `start` events
 `no_match` | `no_match` events
 `err` | `handler_error` events

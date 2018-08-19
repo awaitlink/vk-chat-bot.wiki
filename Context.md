@@ -44,7 +44,7 @@ var Button = vk.kbd.Button
 var colors = vk.kbd.colors
 
 core.cmd('keyboard', $ => {
-  // Set 'true' instead of 'false' to make it disapper after a button was pressed
+  // Set 'true' instead of 'false' to make it disappear after a button was pressed
   var kbd = new Keyboard([
     // Rows
     [
