@@ -1,11 +1,4 @@
-Icon | Color | Meaning | Description
---- | --- | --- | ---
-`[i]` | Green | Information | Just information
-`[!]` | Yellow | Warning | Warnings, or non-fatal errors (e.g. errors in handlers)
-`[!!]` | Red | Error | An error happened (most likely during initialization)
-`[<]` | Regular | Response | The bot responded with a confirmation token
-
-Also, the bot logs statistics each **~10s** (if the statistics changed):
+The bot logs statistics each **~10s** (if they changed):
 
 ```console
 [up:70.425s] rx:32 tx:16 | allow/deny:5/0 typing:3 new:7(start:2) edit:1 | reply:16 | no_match:0 err:0
