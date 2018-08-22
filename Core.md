@@ -10,6 +10,7 @@
 >
 > Handlers for the `message_new` event will be searched in this order:
 > 1. If user pressed the `Start` button => [`on()`](#on) handler for the [`start` event](https://github.com/u32i64/vk-chat-bot/wiki/Special-events)
+> 1. If service action message => [`on()`](#on) handler for the [`service_action` event](https://github.com/u32i64/vk-chat-bot/wiki/Special-events)
 > 1. [`cmd()`](#cmd)
 > 1. [`regex()`](#regex)
 >

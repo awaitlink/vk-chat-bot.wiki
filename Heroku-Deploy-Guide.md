@@ -70,7 +70,7 @@ git push -u heroku master
 - Go to your app's **logs** (in Heroku app dashboard -> `More` -> `View logs`)
 - If you see a **log message** like the one below, then the bot has launched successfully:
 ```console
-vk-chat-bot info Server is listening on port 12345
+  bot info Server is listening on port 12345
 ```
 If something is not working, feel free to [open an issue](https://github.com/u32i64/vk-chat-bot/issues) on GitHub.
 - Now go back to VK's **Callback API settings**, and press the `Confirm` button.
