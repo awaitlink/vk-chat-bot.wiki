@@ -9,15 +9,16 @@
 > **Only one handler will be called for an event** (the only exception is the `handler_error` event, which is called when an error is thrown in other handler).
 >
 > Handlers for the `message_new` event will be searched in this order:
-> 1. If user pressed the `Start` button => [`on()`](#on) handler for the [`start` event](https://github.com/u32i64/vk-chat-bot/wiki/Special-events)
 > 1. If service action message => [`on()`](#on) handler for the [`service_action` event](https://github.com/u32i64/vk-chat-bot/wiki/Special-events)
+> 1. If user pressed the `Start` button => [`on()`](#on) handler for the [`start` event](https://github.com/u32i64/vk-chat-bot/wiki/Special-events)
+> 1. [`payload()`](#payload)
 > 1. [`cmd()`](#cmd)
 > 1. [`regex()`](#regex)
 >
 > For other events, the matching [`on()`](#on) handler will be called.
 
 #### Value passed to handler
-A `Context` object is passed to every handler. See [Context](https://github.com/u32i64/vk-chat-bot/wiki/Context) wiki for information about using it.
+A `Context` object is passed to every handler. See [`Context`](https://github.com/u32i64/vk-chat-bot/wiki/Context) wiki for information about using it.
 
 #### `on()`
 > Handles various special events (see [Special events](https://github.com/u32i64/vk-chat-bot/wiki/Special-events) for more information)    
@@ -38,6 +39,44 @@ Name | Type | Required | Description
 ```js
 core.on('no_match', $ => {
   $.text('I don\'t know how to respond to your message.')
+})
+```
+
+#### `payload()`
+> Handles payload matches
+
+###### Syntax
+```js
+core.payload(payload, handler)
+```
+
+###### Parameters
+Name | Type | Required | Description
+---|---|---|---
+`payload` | Anything | **Yes** | Payload you want to handle
+`handler` | Function | **Yes** | The handler that will handle the event
+
+###### Example
+```js
+// Create a keyboard
+var Keyboard = vk.kbd.Keyboard
+var Button = vk.kbd.Button
+var colors = vk.kbd.colors
+
+var kbd = new Keyboard([[
+    // Clicking on this button will send the payload {a: 'b'}
+    new Button('Test', colors.default, {a: 'b'})
+]], false)
+
+// When asked, send the keyboard
+core.regex(/keyboard/i, $ => {
+  $.keyboard(kbd)
+  $.text('Here it is!')
+})
+
+// When button was pressed
+core.payload({a: 'b'}, $ => {
+  $.text('Received secret payload!')
 })
 ```
 

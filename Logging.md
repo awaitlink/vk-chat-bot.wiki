@@ -1,7 +1,7 @@
 The bot logs statistics each **~10s** (if they changed):
 
 ```console
-[12h 34m 56s] rx:32 tx:16 | allow/deny:5/0 typing:3 new:7(start:2 action:1) edit:1 | reply:16 | no_match:0 err:0
+ stat info [12y 34d 12h 34m 56s] rx:32 tx:16 | allow/deny:5/0 typing:3 new:7(start:2 action:1) edit:1 | reply:16 | no_match:0 err:0
 ```
 
 ###### General statistics
