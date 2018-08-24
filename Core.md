@@ -45,15 +45,22 @@ core.on('no_match', $ => {
 #### `payload()`
 > Handles payload matches
 
+> **Note**: exact handlers are searched first, and only if they don't match, the search for a dynamic handler begins.
+
 ###### Syntax
 ```js
+// Exact match
 core.payload(payload, handler)
+
+// Dynamic match
+core.payload(tester, handler)
 ```
 
 ###### Parameters
 Name | Type | Required | Description
 ---|---|---|---
-`payload` | Anything | **Yes** | Payload you want to handle
+`payload` | Anything, except Function | **Yes** | Exact payload that you want to handle
+`tester` | Function | **Yes** | Function which will be given the `payload` received and its `parsed` version (or `null` if the `payload` is invalid JSON)
 `handler` | Function | **Yes** | The handler that will handle the event
 
 ###### Example
@@ -65,7 +72,8 @@ var colors = vk.kbd.colors
 
 var kbd = new Keyboard([[
     // Clicking on this button will send the payload {a: 'b'}
-    new Button('Test', colors.default, {a: 'b'})
+    new Button('Test 1', colors.default, {a: 'b'}),
+    new Button('Test 2', colors.default, {a: 'b', c: 'd'})
 ]], false)
 
 // When asked, send the keyboard
@@ -73,10 +81,25 @@ core.regex(/keyboard/i, $ => {
   $.keyboard(kbd)
   $.text('Here it is!')
 })
-
-// When button was pressed
+```
+```js
+// Exact match
 core.payload({a: 'b'}, $ => {
   $.text('Received secret payload!')
+})
+```
+```js
+// Dynamic payload
+// In this case, the handler will run only if the
+// payload's property `c` contains the value `d`.
+core.payload((payload, parsed) => {
+  if (parsed) { // If the payload is a valid JSON
+    return parsed.c === 'd'
+  } else {
+    return false
+  }
+}, $ => {
+  $.text(`In message '${$.msg}', payload.c is 'd'!`)
 })
 ```
 
